@@ -45,12 +45,13 @@ public class ShowdownApp {
 
         System.out.println("JD is an instance of: " + JD.getClass());
 
-       
+
         System.out.println("JD is an instance of: " + myHero.getClass());
 
         //test the fighting stuff
-        SuperHero hero1 = new SuperHero("SuperDude!", 100, 15);
-        SuperHero hero2 = new SuperHero("SuperGirl!", 115, 25);
+        SuperHero hero1 = new SuperHero("JD", 100, 15);
+        SuperHero hero2 = new SuperHero("Walter" +
+                "", 115, 25);
 
         //print some stats
         System.out.println("Before fighting " + hero1.getName() + " has " + hero1.getHealth() + " health");
